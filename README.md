@@ -6,18 +6,6 @@
 
 ---
 
-## 👥 Project Team & Roles
-
-| S.No. | Student Name | University Roll No. | Assigned Role |
-| :---: | :--- | :---: | :--- |
-| 1 | **Kanha Pandey** | 2415000755 | Backend & Crypto Logic (PBKDF2, AES-GCM) |
-| 2 | **Harsh Pachahara** | 2415000648 | Frontend Development & UI/UX |
-| 3 | **Govind Khandelwal** | 2415000614 | Vault Storage & Data Handling (IndexedDB) |
-| 4 | **Jitendra Chauhan** | 2415000735 | Testing & Documentation |
-| 5 | **Gagan Kumar** | 2415000582 | Research & Presentation |
-
----
-
 ## 🔒 Security Architecture & Zero-Knowledge Model
 
 Unlike traditional cloud password managers where credentials are sent to a remote server, **Client-Side Secrets Organizer** executes the complete cryptographic lifecycle directly inside the user's browser:
