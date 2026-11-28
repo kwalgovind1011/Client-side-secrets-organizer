@@ -296,19 +296,13 @@ gantt
 
 ---
 
-## 👥 Team
-
-<div align="center">
-
-| Member | Role |
-|---|---|
-| **Kanha Pandey** | ⚙️ Backend & Crypto Logic |
-| **Harsh Pachahara** | 🎨 Frontend & UI/UX |
-| **Govind Khandelwal** | 🗄️ Vault Storage & Data Handling |
-| **Jitendra Chauhan** | 🧪 Testing & Documentation |
-| **Gagan Kumar** | 🔎 Research & Presentation |
-
-</div>
+| Member | Role | Key Contributions |
+|---|---|---|
+| **Kanha Pandey** | ⚙️ Backend & Crypto Logic | PBKDF2 key derivation, AES-256-GCM, salt/IV handling, sentinel check, password generator |
+| **Harsh Pachahara** | 🎨 Frontend & UI/UX | Figma wireframes, React components, dark theme, strength meter, auto-lock settings UI |
+| **Govind Khandelwal** | 🗄️ Vault Storage & Data Handling | IndexedDB schema, entry CRUD, folders/tags, encrypted backup & restore |
+| **Jitendra Chauhan** | 🧪 Testing & Documentation | Crypto verification tests, edge-case testing, README, synopsis and report |
+| **Gagan Kumar** | 🔎 Research & Presentation | OWASP/GCM research, threat model, comparison study, progress presentations |
 
 ---
 
