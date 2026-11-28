@@ -55,23 +55,6 @@ Traditional cloud password managers send your (encrypted) vault to a remote serv
 
 ---
 
-## 📸 Screenshots
-
-> 💡 Create a `docs/screenshots/` folder, drop your images there and keep the same file names below.
-
-<div align="center">
-
-| 🔓 Unlock Screen | 🗄️ Vault Dashboard |
-|:---:|:---:|
-| <img src="docs/screenshots/unlock.png" alt="Unlock screen" width="420"/> | <img src="docs/screenshots/vault.png" alt="Vault dashboard" width="420"/> |
-
-| ➕ Add / Edit Entry | 🎲 Password Generator + Strength Meter |
-|:---:|:---:|
-| <img src="docs/screenshots/add-entry.png" alt="Add entry" width="420"/> | <img src="docs/screenshots/generator.png" alt="Generator" width="420"/> |
-
-| ⏱️ Auto-Lock Settings | 💾 Encrypted Backup / Restore |
-|:---:|:---:|
-| <img src="docs/screenshots/autolock.png" alt="Auto lock" width="420"/> | <img src="docs/screenshots/backup.png" alt="Backup" width="420"/> |
 
 <!-- Optional demo GIF -->
 <!-- <img src="docs/screenshots/demo.gif" alt="Live demo" width="800"/> -->
